@@ -20,9 +20,9 @@ Você acorda num lugar que não deveria existir e entra outra vez. Cada expediç
 
 **8** classes · **24** caminhos · **120** formas · **8** mundos · **16** guardiões · **9** chefes · **16** elementos · **270** relíquias · **16** Memórias
 
-## Nova na 0.5.0: A Convergência
+## Nova na 0.6.0: Renascimento
 
-Entre o último mundo e o Não-Lugar agora existe uma travessia. Ela mostra tudo o que poderia ter sido.
+A Anomalia ganhou os corpos que merecia, a luta ficou mais física e a travessia, mais viva.
 
 <img src="imagens/caminho.png" alt="O herói caminha por uma estrada feita de fios, entre centenas de esferas" width="100%">
 
@@ -31,12 +31,14 @@ Entre o último mundo e o Não-Lugar agora existe uma travessia. Ela mostra tudo
 | <img src="imagens/tempos.png" alt="O mesmo vale em quatro linhas do tempo"> | <img src="imagens/cidades.png" alt="Duas cidades, uma de cabeça para baixo sob a outra"> |
 | <img src="imagens/helice.png" alt="Uma hélice gigante feita de cabos"> | <img src="imagens/fendas.png" alt="Camadas de realidade rasgadas em volta de um caminho"> |
 
-- Uma cena de noventa segundos, desenhada pixel a pixel: vinte e três travessias por linhas do tempo que nunca acabam
-- Trilha e sons próprios, com o herói vestido com as cores da sua classe
-- Dez das dezesseis Memórias refeitas ou refinadas, com pessoas que falam como pessoas
-- Quem vence no Juramento de Hecatombe encontra algo depois do epitáfio. Só isso
-- A travessia pode ser pausada ou pulada, e respeita a opção de menos movimento
-- Seu progresso e sua expedição guardada continuam valendo
+- As três formas finais da Anomalia, redesenhadas do zero: um corpo que chega atrasado, uma mão que não termina e um traje que dança sem ninguém dentro
+- Cada mundo sangra do seu jeito: sangue, óleo, seiva, brasa. Escolha quanto em Configurações, Sangue
+- No Frenesi você ouve o próprio corpo: o coração dispara e só sossega quando acaba
+- Dois guardiões do Não-Lugar refeitos
+- Na Convergência o herói agora hesita, corre e salta quando o caminho se desfaz
+- Corrigido um canto onde o herói ficava preso ao se levantar
+- Quem já foi até o fim no Juramento de Hecatombe talvez queira ir de novo
+- Dano, dificuldade e recompensas não mudaram. Seu progresso e sua expedição guardada continuam valendo
 
 [Ver todas as novidades](NOVIDADES.md)
 
@@ -44,7 +46,7 @@ Entre o último mundo e o Não-Lugar agora existe uma travessia. Ela mostra tudo
 
 | Aparelho | Launcher | Jogo que ele instala | Requisitos |
 | --- | --- | --- | --- |
-| **Windows** | [HECATOMP-Launcher.exe](https://github.com/iraroque44-sudo/hecatomp/releases/latest/download/HECATOMP-Launcher.exe) (1.3.0) | 0.5.0 | Windows 10 ou 11 de 64 bits, OpenGL 3.3, cerca de 210 MB |
+| **Windows** | [HECATOMP-Launcher.exe](https://github.com/iraroque44-sudo/hecatomp/releases/latest/download/HECATOMP-Launcher.exe) (1.3.0) | 0.6.0 | Windows 10 ou 11 de 64 bits, OpenGL 3.3, cerca de 210 MB |
 | **Android** | [HECATOMP-Launcher.apk](https://github.com/iraroque44-sudo/hecatomp/releases/latest/download/HECATOMP-Launcher.apk) | 0.2.0 | Android 7 ou superior, processador ARM, OpenGL ES 3.0 |
 
 1. Baixe o launcher do seu aparelho e abra.
@@ -53,7 +55,7 @@ Entre o último mundo e o Não-Lugar agora existe uma travessia. Ela mostra tudo
 
 O launcher cuida do resto: baixa, confere, atualiza e abre o jogo. O Windows avisa que o programa não é conhecido, porque ele não tem assinatura digital paga. O [guia de instalação](guias/instalar.md) mostra o que fazer.
 
-> A versão 0.5.0 é só para Windows. No Android o jogo continua na 0.2.0, sem as novidades das versões seguintes.
+> A versão 0.6.0 é só para Windows. No Android o jogo continua na 0.2.0, sem as novidades das versões seguintes.
 
 ## O launcher
 

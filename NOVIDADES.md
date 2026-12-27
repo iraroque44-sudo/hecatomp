@@ -4,6 +4,25 @@
 
 O mesmo histórico aparece na tela inicial do launcher. As versões abaixo são as do Windows; no Android o jogo está na 0.2.0.
 
+## Renascimento
+
+27/12/2026 · Versão 0.6.0
+
+<img src="imagens/renascimento.png" alt="Renascimento" width="640">
+
+
+
+A Anomalia ganhou os corpos que merecia, a luta ficou mais física e a travessia, mais viva.
+
+- As três formas finais da Anomalia, redesenhadas do zero: um corpo que chega atrasado, uma mão que não termina e um traje que dança sem ninguém dentro
+- Cada mundo sangra do seu jeito: sangue, óleo, seiva, brasa. Escolha quanto em Configurações, Sangue
+- No Frenesi você ouve o próprio corpo: o coração dispara e só sossega quando acaba
+- Dois guardiões do Não-Lugar refeitos
+- Na Convergência o herói agora hesita, corre e salta quando o caminho se desfaz
+- Corrigido um canto onde o herói ficava preso ao se levantar
+- Quem já foi até o fim no Juramento de Hecatombe talvez queira ir de novo
+- Dano, dificuldade e recompensas não mudaram. Seu progresso e sua expedição guardada continuam valendo
+
 ## A Convergência
 
 27/12/2026 · Versão 0.5.0

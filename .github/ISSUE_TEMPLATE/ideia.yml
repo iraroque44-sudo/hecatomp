@@ -1,0 +1,9 @@
+name: Uma ideia
+description: Algo que deixaria o jogo melhor
+title: "[Ideia] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: ideia
+    attributes: {label: Conte a ideia, description: "O que mudaria e por quê"}
+    validations: {required: true}

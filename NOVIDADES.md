@@ -1,21 +1,112 @@
+[← Página inicial](README.md)
+
 # Novidades
+
+O mesmo histórico aparece na tela inicial do launcher. As versões abaixo são as do Windows; no Android o jogo está na 0.2.0.
+
+## A Convergência
+
+27/12/2026 · Versão 0.5.0
+
+<img src="imagens/linhas.png" alt="A Convergência" width="640">
+
+
+
+Entre o último mundo e o Não-Lugar agora existe uma travessia. Ela mostra tudo o que poderia ter sido.
+
+- Uma cena de noventa segundos, desenhada pixel a pixel: vinte e três travessias por linhas do tempo que nunca acabam
+- Trilha e sons próprios, com o herói vestido com as cores da sua classe
+- Dez das dezesseis Memórias refeitas ou refinadas, com pessoas que falam como pessoas
+- Quem vence no Juramento de Hecatombe encontra algo depois do epitáfio. Só isso
+- A travessia pode ser pausada ou pulada, e respeita a opção de menos movimento
+- Seu progresso e sua expedição guardada continuam valendo
+
+## Um launcher com vida
+
+27/12/2026
+
+<img src="imagens/tempos.png" alt="Um launcher com vida" width="640">
+
+
+
+A página inicial foi refeita.
+
+- Capa que se reveza entre cenas do jogo e para quando você está em outra janela
+- Destaques da versão, números e dicas logo na entrada
+- Histórico dobrável, para ler só o que interessa
+
+## O que você se torna
+
+26/12/2026 · Versão 0.4.0
+
+<img src="imagens/formas.png" alt="O que você se torna" width="640">
+
+
+
+As 120 formas foram refeitas. Cada caminho agora cresce até virar outra coisa, e a última não cabe na moldura.
+
+- Vinte e quatro linhagens com aparato próprio: catedrais de velas, relógios planetários, pomares, asas de serafim, um baile de máscaras
+- Cada patamar muda a silhueta de verdade, de frente, de lado e de costas
+- A tela de evolução mostra inteira a forma que você vai vestir
+- Alcance, golpes e tempos continuam os mesmos: muda o que você é, não como se joga
+- Sua expedição guardada e seu progresso continuam valendo
+
+## A borda
+
+26/12/2026 · Versão 0.4.0
+
+<img src="imagens/borda.png" alt="A borda" width="640">
+
+
+
+Um dos mundos tem fim. Quase ninguém olha para baixo.
+
+- Não vamos contar mais do que isso
+- Correção de 26/12: o que espera depois dela ficou muito mais pesado. Se for até o fim, comece com o volume baixo
+
+## Alguém mora aqui
+
+26/12/2026 · Versão 0.3.1
+
+<img src="imagens/aberracoes.png" alt="Alguém mora aqui" width="640">
+
+
+
+Os oito mundos agora têm gente, e cada um vive a lei do lugar onde nasceu. Você pode mudar isso.
+
+- Sete aberrações redesenhadas do zero, com movimento, respiração e um golpe que só aquele mundo tem
+- Moradores atravessam cada mapa. Dá para libertá-los, e eles seguem adiante com o que sabem
+- Bichos pequenos fogem do barulho, vivem do que cai e avisam pelo silêncio
+- Pistas para encontrar os dois guardiões de cada mundo, com seta e lugar no mapa
+- Uma recompensa para quem zerar sem deixar nenhum guardião para trás
+- Marcos novos na Floresta, no Oceano e no Jardim, e menos monstros por vez
+- Nas Memórias ninguém mais ataca você
+- E coisas que não vamos contar. Nem todas estão dentro do jogo
 
 ## Mundos para se perder
 
-26/12/2026 · Windows 0.3.0
+26/12/2026 · Versão 0.3.0
+
+<img src="imagens/expansao.png" alt="Mundos para se perder" width="640">
+
+
 
 A maior atualização do HECATOMP até aqui: os oito mundos foram refeitos por inteiro.
 
 - Oito mundos muito maiores, montados de novo a cada partida, cada um com sua própria forma
 - Dezesseis guardiões inéditos, dois por mundo, com golpes, sons e arenas só deles
 - Lugares que reagem: bosques que respiram, máquinas que atraem, marés, portas que trocam de lado
-- Vestígios de quem viveu ali, para quem andar com calma
+- Rastros de quem vive ali, para quem andar com calma
 - Cenário, criaturas e efeitos novos em pixel art
 - Suas classes, evoluções, elementos e seu progresso continuam valendo
 
 ## Um launcher que se cuida sozinho
 
 26/12/2026
+
+<img src="imagens/capa.png" alt="Um launcher que se cuida sozinho" width="640">
+
+
 
 O launcher do computador procura, baixa e instala as novidades sem pedir nada.
 
@@ -26,6 +117,10 @@ O launcher do computador procura, baixa e instala as novidades sem pedir nada.
 ## A porta de entrada
 
 25/12/2026
+
+<img src="imagens/lugar_4.png" alt="A porta de entrada" width="640">
+
+
 
 O HECATOMP ganhou launcher no computador e no celular, e o jogo inteiro ficou mais leve.
 
@@ -38,6 +133,10 @@ O HECATOMP ganhou launcher no computador e no celular, e o jogo inteiro ficou ma
 ## Os chefes aprenderam a morrer
 
 24/12/2026
+
+<img src="imagens/chefe_0.png" alt="Os chefes aprenderam a morrer" width="640">
+
+
 
 Cada entidade ganhou voz, golpes só dela e uma queda à altura.
 

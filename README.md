@@ -18,27 +18,26 @@ Roguelite de ação em pixel art para uma pessoa. Funciona sem internet.
 
 Você acorda num lugar que não deveria existir e entra outra vez. Cada expedição refaz os mundos, e cada morte leva tudo, menos o que você aprendeu. Um roguelite de ação em pixel art, para jogar sem internet.
 
-**8** classes · **24** caminhos · **120** formas · **8** mundos · **16** guardiões · **9** chefes · **16** elementos · **270** relíquias · **16** Memórias
+**8** classes · **24** caminhos · **120** formas · **8** mundos · **16** guardiões · **9** chefes · **16** elementos · **570** relíquias · **16** Memórias
 
-## Nova na 0.6.0: Renascimento
+## Nova na 0.7.0: O Que Resta de Pé
 
-A Anomalia ganhou os corpos que merecia, a luta ficou mais física e a travessia, mais viva.
+O mundo agora quebra, as pessoas agora podem morrer, e o seu corpo mostra cada escolha que você fez.
 
-<img src="imagens/caminho.png" alt="O herói caminha por uma estrada feita de fios, entre centenas de esferas" width="100%">
+<img src="imagens/ruinas.png" alt="O herói abre um buraco numa parede de tijolos, com pedras voando" width="100%">
 
 | | |
 | --- | --- |
-| <img src="imagens/tempos.png" alt="O mesmo vale em quatro linhas do tempo"> | <img src="imagens/cidades.png" alt="Duas cidades, uma de cabeça para baixo sob a outra"> |
-| <img src="imagens/helice.png" alt="Uma hélice gigante feita de cabos"> | <img src="imagens/fendas.png" alt="Camadas de realidade rasgadas em volta de um caminho"> |
+| <img src="imagens/escolta.png" alt="O herói entre uma fila de moradores e os inimigos"> | <img src="imagens/escolhas.png" alt="A mesma forma final com quatro combinações de disciplinas"> |
 
-- As três formas finais da Anomalia, redesenhadas do zero: um corpo que chega atrasado, uma mão que não termina e um traje que dança sem ninguém dentro
-- Cada mundo sangra do seu jeito: sangue, óleo, seiva, brasa. Escolha quanto em Configurações, Sangue
-- No Frenesi você ouve o próprio corpo: o coração dispara e só sossega quando acaba
-- Dois guardiões do Não-Lugar refeitos
-- Na Convergência o herói agora hesita, corre e salta quando o caminho se desfaz
-- Corrigido um canto onde o herói ficava preso ao se levantar
-- Quem já foi até o fim no Juramento de Hecatombe talvez queira ir de novo
-- Dano, dificuldade e recompensas não mudaram. Seu progresso e sua expedição guardada continuam valendo
+- Trezentas relíquias novas: exclusivas de classe, de elemento, de caminho, de disciplina, de vínculo e anômalas. Agora são 570
+- Fúria, Égide e Fluxo aparecem no corpo e na arma desde a primeira, e cada mistura tem a sua silhueta
+- Paredes finas abrem, móveis se partem, e o que morava na pedra sente. Cada mundo racha, sangra e cicatriza do seu jeito
+- Os moradores ganharam rosto, medo e vida própria. Solte um grupo e leve todos até um lugar seguro: quem cai não volta nesta expedição
+- Proteja ficando na frente, bloqueando ou parando quem ataca. Quanto mais gente chega, maior o prêmio. É opcional
+- Vinte e oito reações redesenhadas, com som próprio, e trocar de elemento agora se vê e se sente
+- Os avisos de perigo ficam sempre por cima dos efeitos, mesmo no meio do caos
+- Seu progresso e sua expedição guardada continuam valendo
 
 [Ver todas as novidades](NOVIDADES.md)
 
@@ -46,7 +45,7 @@ A Anomalia ganhou os corpos que merecia, a luta ficou mais física e a travessia
 
 | Aparelho | Launcher | Jogo que ele instala | Requisitos |
 | --- | --- | --- | --- |
-| **Windows** | [HECATOMP-Launcher.exe](https://github.com/iraroque44-sudo/hecatomp/releases/latest/download/HECATOMP-Launcher.exe) (1.3.0) | 0.6.0 | Windows 10 ou 11 de 64 bits, OpenGL 3.3, cerca de 210 MB |
+| **Windows** | [HECATOMP-Launcher.exe](https://github.com/iraroque44-sudo/hecatomp/releases/latest/download/HECATOMP-Launcher.exe) (1.3.0) | 0.7.0 | Windows 10 ou 11 de 64 bits, OpenGL 3.3, cerca de 210 MB |
 | **Android** | [HECATOMP-Launcher.apk](https://github.com/iraroque44-sudo/hecatomp/releases/latest/download/HECATOMP-Launcher.apk) | 0.2.0 | Android 7 ou superior, processador ARM, OpenGL ES 3.0 |
 
 1. Baixe o launcher do seu aparelho e abra.
@@ -55,7 +54,7 @@ A Anomalia ganhou os corpos que merecia, a luta ficou mais física e a travessia
 
 O launcher cuida do resto: baixa, confere, atualiza e abre o jogo. O Windows avisa que o programa não é conhecido, porque ele não tem assinatura digital paga. O [guia de instalação](guias/instalar.md) mostra o que fazer.
 
-> A versão 0.6.0 é só para Windows. No Android o jogo continua na 0.2.0, sem as novidades das versões seguintes.
+> A versão 0.7.0 é só para Windows. No Android o jogo continua na 0.2.0, sem as novidades das versões seguintes.
 
 ## O launcher
 

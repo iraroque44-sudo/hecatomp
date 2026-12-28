@@ -35,6 +35,19 @@ Morrer encerra a expedição. Descobertas e maestria ficam com você.
 
 Arraste o disco esquerdo para andar e segure **Golpe** para atacar: o herói mira no inimigo próximo. Arraste **Golpe** ou **Pesado** para mirar por conta própria. O tamanho, a transparência e o modo canhoto ficam nas configurações.
 
+## Moradores
+
+Alguns grupos vivem presos à lei do mundo deles. Com **F** você solta um grupo, e ele caminha até um lugar seguro.
+
+- Cada pessoa tem a própria vida. Quem cai não volta nesta expedição.
+- O círculo no chão mostra onde o golpe vai cair. Pare quem ataca, bloqueie por perto ou entre na frente.
+- Com inimigo perto, a fila para. Longe de você, ela espera, e ninguém se fere.
+- O prêmio cresce com o número de pessoas que chegam. Não é obrigatório.
+
+## O cenário quebra
+
+Paredes finas abrem, móveis se partem e as grossas só racham. Cada elemento fere melhor um tipo de lugar.
+
 ## Juramentos
 
 | Juramento | Para quem |
@@ -57,3 +70,5 @@ Arraste o disco esquerdo para andar e segure **Golpe** para atacar: o herói mir
 - Quando uma Memória começa, ninguém ataca você. Fique e escute.
 - Esc guarda a escolha de nível. V reabre quando quiser.
 - Cada mundo tem dois guardiões opcionais. Entrar na praça aceita a luta.
+- Um grupo libertado para quando alguém o ameaça. Limpe o caminho ou fique entre os dois.
+- Parede fina racha com poucos golpes pesados. As grossas só guardam a marca.

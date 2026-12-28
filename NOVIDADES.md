@@ -4,6 +4,25 @@
 
 O mesmo histórico aparece na tela inicial do launcher. As versões abaixo são as do Windows; no Android o jogo está na 0.2.0.
 
+## O Que Resta de Pé
+
+28/12/2026 · Versão 0.7.0
+
+<img src="imagens/ruinas.png" alt="O Que Resta de Pé" width="640">
+
+
+
+O mundo agora quebra, as pessoas agora podem morrer, e o seu corpo mostra cada escolha que você fez.
+
+- Trezentas relíquias novas: exclusivas de classe, de elemento, de caminho, de disciplina, de vínculo e anômalas. Agora são 570
+- Fúria, Égide e Fluxo aparecem no corpo e na arma desde a primeira, e cada mistura tem a sua silhueta
+- Paredes finas abrem, móveis se partem, e o que morava na pedra sente. Cada mundo racha, sangra e cicatriza do seu jeito
+- Os moradores ganharam rosto, medo e vida própria. Solte um grupo e leve todos até um lugar seguro: quem cai não volta nesta expedição
+- Proteja ficando na frente, bloqueando ou parando quem ataca. Quanto mais gente chega, maior o prêmio. É opcional
+- Vinte e oito reações redesenhadas, com som próprio, e trocar de elemento agora se vê e se sente
+- Os avisos de perigo ficam sempre por cima dos efeitos, mesmo no meio do caos
+- Seu progresso e sua expedição guardada continuam valendo
+
 ## Renascimento
 
 27/12/2026 · Versão 0.6.0

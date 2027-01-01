@@ -21,7 +21,7 @@ Use **Ajustes > Corrigir agora**. Se continuar, [conte o que aconteceu](https://
 Só para baixar e atualizar.
 
 **Por que o Android está em outra versão?**
-A 0.7.0 ainda não foi levada para celulares. No Android o jogo continua na 0.2.0.
+A 0.7.1 ainda não foi levada para celulares. No Android o jogo continua na 0.2.0.
 
 **Posso diminuir os clarões e o movimento?**
 Sim, nas configurações do jogo. As cenas longas também podem ser puladas.

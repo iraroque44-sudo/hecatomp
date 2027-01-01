@@ -4,6 +4,28 @@
 
 O mesmo histórico aparece na tela inicial do launcher. As versões abaixo são as do Windows; no Android o jogo está na 0.2.0.
 
+## Traço por Traço
+
+01/01/2027 · Versão 0.7.1
+
+<img src="imagens/formas.png" alt="Traço por Traço" width="640">
+
+
+
+A versão anterior prometeu rever toda a arte do jogo e não cumpriu. Esta cumpre: cada desenho foi olhado, e o que não estava à altura foi refeito à mão.
+
+- Os 120 corpos dos heróis revistos um por um, com silhueta própria em cada patamar, de frente, de lado e de costas
+- Cada caminho tem agora a sua ombreira: engrenagem, cruz, vela, pena, letreiro. Ela cresce com você e nenhuma se repete
+- Fúria rasga as costas, Égide fecha o quadril e Fluxo solta caudas, sempre na matéria do caminho: osso, cristal, cera, cabo
+- Criaturas, insetos, guardiões, moradores, armas, cenário, relíquias e efeitos passaram pela mesma revisão
+- Trocar de elemento percorre a arma, a mão, o braço e o corpo nos dezesseis elementos
+- Os avisos no chão mostram agora o tamanho exato do golpe: investidas, ondas e mandíbulas não pegam mais fora do desenho
+- Corrigido: os golpes em leque dos guardiões não mostravam a área durante quase todo o aviso, e as luas de um deles nasciam longe do lugar avisado
+- Todo golpe agora acende no chão o lugar exato que feriu, e escudo, domínio, marca e execução ganharam sinais desenhados
+- Os guardiões agora caem de verdade: o chão do mundo racha, engole o corpo e sobram as coisas que eram dele
+- Corrigido: na última evolução, a loja, as relíquias e a escolha de rota podiam aparecer vazias
+- Dano, dificuldade e recompensas não mudaram. Seu progresso e sua expedição guardada continuam valendo
+
 ## O Que Resta de Pé
 
 28/12/2026 · Versão 0.7.0

@@ -20,9 +20,9 @@ Você acorda num lugar que não deveria existir e entra outra vez. Cada expediç
 
 **8** classes · **24** caminhos · **120** formas · **8** mundos · **16** guardiões · **9** chefes · **16** elementos · **570** relíquias · **16** Memórias
 
-## Nova na 0.7.0: O Que Resta de Pé
+## Nova na 0.7.1: Traço por Traço
 
-O mundo agora quebra, as pessoas agora podem morrer, e o seu corpo mostra cada escolha que você fez.
+A versão anterior prometeu rever toda a arte do jogo e não cumpriu. Esta cumpre: cada desenho foi olhado, e o que não estava à altura foi refeito à mão.
 
 <img src="imagens/ruinas.png" alt="O herói abre um buraco numa parede de tijolos, com pedras voando" width="100%">
 
@@ -30,14 +30,17 @@ O mundo agora quebra, as pessoas agora podem morrer, e o seu corpo mostra cada e
 | --- | --- |
 | <img src="imagens/escolta.png" alt="O herói entre uma fila de moradores e os inimigos"> | <img src="imagens/escolhas.png" alt="A mesma forma final com quatro combinações de disciplinas"> |
 
-- Trezentas relíquias novas: exclusivas de classe, de elemento, de caminho, de disciplina, de vínculo e anômalas. Agora são 570
-- Fúria, Égide e Fluxo aparecem no corpo e na arma desde a primeira, e cada mistura tem a sua silhueta
-- Paredes finas abrem, móveis se partem, e o que morava na pedra sente. Cada mundo racha, sangra e cicatriza do seu jeito
-- Os moradores ganharam rosto, medo e vida própria. Solte um grupo e leve todos até um lugar seguro: quem cai não volta nesta expedição
-- Proteja ficando na frente, bloqueando ou parando quem ataca. Quanto mais gente chega, maior o prêmio. É opcional
-- Vinte e oito reações redesenhadas, com som próprio, e trocar de elemento agora se vê e se sente
-- Os avisos de perigo ficam sempre por cima dos efeitos, mesmo no meio do caos
-- Seu progresso e sua expedição guardada continuam valendo
+- Os 120 corpos dos heróis revistos um por um, com silhueta própria em cada patamar, de frente, de lado e de costas
+- Cada caminho tem agora a sua ombreira: engrenagem, cruz, vela, pena, letreiro. Ela cresce com você e nenhuma se repete
+- Fúria rasga as costas, Égide fecha o quadril e Fluxo solta caudas, sempre na matéria do caminho: osso, cristal, cera, cabo
+- Criaturas, insetos, guardiões, moradores, armas, cenário, relíquias e efeitos passaram pela mesma revisão
+- Trocar de elemento percorre a arma, a mão, o braço e o corpo nos dezesseis elementos
+- Os avisos no chão mostram agora o tamanho exato do golpe: investidas, ondas e mandíbulas não pegam mais fora do desenho
+- Corrigido: os golpes em leque dos guardiões não mostravam a área durante quase todo o aviso, e as luas de um deles nasciam longe do lugar avisado
+- Todo golpe agora acende no chão o lugar exato que feriu, e escudo, domínio, marca e execução ganharam sinais desenhados
+- Os guardiões agora caem de verdade: o chão do mundo racha, engole o corpo e sobram as coisas que eram dele
+- Corrigido: na última evolução, a loja, as relíquias e a escolha de rota podiam aparecer vazias
+- Dano, dificuldade e recompensas não mudaram. Seu progresso e sua expedição guardada continuam valendo
 
 [Ver todas as novidades](NOVIDADES.md)
 
@@ -45,7 +48,7 @@ O mundo agora quebra, as pessoas agora podem morrer, e o seu corpo mostra cada e
 
 | Aparelho | Launcher | Jogo que ele instala | Requisitos |
 | --- | --- | --- | --- |
-| **Windows** | [HECATOMP-Launcher.exe](https://github.com/iraroque44-sudo/hecatomp/releases/latest/download/HECATOMP-Launcher.exe) (1.3.0) | 0.7.0 | Windows 10 ou 11 de 64 bits, OpenGL 3.3, cerca de 210 MB |
+| **Windows** | [HECATOMP-Launcher.exe](https://github.com/iraroque44-sudo/hecatomp/releases/latest/download/HECATOMP-Launcher.exe) (1.3.0) | 0.7.1 | Windows 10 ou 11 de 64 bits, OpenGL 3.3, cerca de 210 MB |
 | **Android** | [HECATOMP-Launcher.apk](https://github.com/iraroque44-sudo/hecatomp/releases/latest/download/HECATOMP-Launcher.apk) | 0.2.0 | Android 7 ou superior, processador ARM, OpenGL ES 3.0 |
 
 1. Baixe o launcher do seu aparelho e abra.
@@ -54,7 +57,7 @@ O mundo agora quebra, as pessoas agora podem morrer, e o seu corpo mostra cada e
 
 O launcher cuida do resto: baixa, confere, atualiza e abre o jogo. O Windows avisa que o programa não é conhecido, porque ele não tem assinatura digital paga. O [guia de instalação](guias/instalar.md) mostra o que fazer.
 
-> A versão 0.7.0 é só para Windows. No Android o jogo continua na 0.2.0, sem as novidades das versões seguintes.
+> A versão 0.7.1 é só para Windows. No Android o jogo continua na 0.2.0, sem as novidades das versões seguintes.
 
 ## O launcher
 

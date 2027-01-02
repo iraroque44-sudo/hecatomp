@@ -4,6 +4,28 @@
 
 O mesmo histórico aparece na tela inicial do launcher. As versões abaixo são as do Windows; no Android o jogo está na 0.2.0.
 
+## Renascimento dos Bosses
+
+01/01/2027 · Versão 0.7.2
+
+<img src="imagens/chefes.png" alt="Renascimento dos Bosses" width="640">
+
+
+
+Os nove chefes foram desenhados de novo, pose por pose. Cada um tem corpo, peso, jeito de bater e jeito de cair que são só dele.
+
+- Nove corpos novos, desenhados à mão: eles se preparam, batem, erram o passo e cedem, em vez de balançar no lugar
+- Cada golpe tem a sua pose. Dá para saber o que vem olhando para o corpo, e não só para o chão
+- As três fases mudam o corpo de verdade: o que quebra fica quebrado até o fim da luta
+- Cada chefe range, arrasta e pisa com um som próprio; no último, a música se cala quando ele se cala
+- O último chefe foi o mais refeito. O que você enfrentou no caminho pesa na luta contra ele
+- A queda de cada um tem atuação própria, e o chão cede no tamanho do corpo dele
+- Corrigido: o golpe dos guardiões tremia no momento de acertar
+- Corrigido: um chefe vencido não pode mais ser chamado de novo na mesma região
+- Uma das cenas de despedida ganhou um plano que continua o anterior, sem interromper o que acontece nele
+- O golpe Memória do último chefe é outro. Nos demais, vida, dano e recompensas não mudaram
+- Seu progresso e sua expedição guardada continuam valendo
+
 ## Traço por Traço
 
 01/01/2027 · Versão 0.7.1
